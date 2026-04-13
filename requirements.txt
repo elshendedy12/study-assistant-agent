@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+chromadb
+sentence-transformers
+langchain
+google-generativeai
+requests
+python-dotenv

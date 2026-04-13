@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.env.txt
+chroma/
+chroma_db/
+backend/rag_store/
+*.pdf
